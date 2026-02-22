@@ -1,0 +1,12 @@
+{
+  "metrics": {
+    "CAGR (Strategy)": "3.5%",
+    "Sharpe (Strategy)": "0.85",
+    "Max Drawdown": "-2.5%",
+    "Total Return": "7.0%",
+    "Win Rate": "50.0%",
+    "Trade Entries": "60"
+  },
+  "plot1": "docs_images/energy_regime_sample.png",
+  "plot2": "docs_images/winrate_history_sample.png"
+}
